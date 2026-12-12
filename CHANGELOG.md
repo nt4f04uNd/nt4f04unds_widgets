@@ -1,4 +1,5 @@
 ## Unreleased
+* Add new arguments to `NFIconButton` and replace `size` argument with `constraints`.
 
 ## 8.0.0
 * Support Flutter 3.50.
